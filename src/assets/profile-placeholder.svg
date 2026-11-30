@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" fill="none">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="400" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14161B"/>
+      <stop offset="100%" stop-color="#0C0D10"/>
+    </linearGradient>
+    <radialGradient id="studioGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#6B8AFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6B8AFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="420" rx="20" fill="url(#studioBg)"/>
+  <path d="M0 84H400M0 168H400M0 252H400M0 336H400M80 0V420M160 0V420M240 0V420M320 0V420" stroke="#F3F2EE" stroke-opacity="0.05" stroke-width="1"/>
+  <rect width="400" height="420" rx="20" fill="url(#studioGlow)"/>
+  <circle cx="200" cy="186" r="96" stroke="#6B8AFF" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="5 5"/>
+  <circle cx="200" cy="186" r="76" stroke="#F3F2EE" stroke-opacity="0.1" stroke-width="1"/>
+  <text x="200" y="204" text-anchor="middle" font-family="Space Grotesk, Inter, sans-serif" font-size="60" font-weight="700" fill="#F3F2EE" letter-spacing="4">NK</text>
+  <rect x="122" y="318" width="156" height="34" rx="17" fill="#14161B" stroke="#6B8AFF" stroke-opacity="0.35"/>
+  <text x="200" y="339" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#6B8AFF" letter-spacing="1.5">AIML • CLASS '29</text>
+</svg>

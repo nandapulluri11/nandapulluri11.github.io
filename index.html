@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nanda Kishore | Aspiring Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Explore the portfolio of Nanda Kishore, an AIML student and aspiring Full Stack Developer interested in software development, AI, and cloud computing."
+    />
+    <meta
+      name="keywords"
+      content="Nanda Kishore, Full Stack Developer, AIML, Malla Reddy University, Python, React, Flask, Cloud Computing, Portfolio"
+    />
+    <meta name="author" content="Nanda Kishore" />
+
+    <!-- Open Graph / Social Metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nanda Kishore | Aspiring Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Explore the portfolio of Nanda Kishore, an AIML student and aspiring Full Stack Developer interested in software development, AI, and cloud computing."
+    />
+    <meta property="og:url" content="https://nandapulluri11.netlify.app" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nanda Kishore | Aspiring Full Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Explore the portfolio of Nanda Kishore, an AIML student and aspiring Full Stack Developer interested in software development, AI, and cloud computing."
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Fonts: Space Grotesk, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash on initial load -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('nk-portfolio-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FAF9F6] text-[#141619] antialiased selection:bg-[#254EDB]/15 selection:text-[#254EDB] dark:bg-[#0C0D10] dark:text-[#F3F2EE] dark:selection:bg-[#6B8AFF]/20 dark:selection:text-[#6B8AFF]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
