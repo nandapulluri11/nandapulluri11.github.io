@@ -42,7 +42,7 @@ export const projects: ProjectItem[] = [
     categories: ['Full Stack', 'Web Development'],
     githubUrl: 'https://github.com/nandapulluri11/nutrigudie',
     liveUrl: null,
-    screenshotUrl: null,
+    screenshotUrl: '/images/projects/nutriguide.jpg',
     accentLabel: 'Health & Nutrition Web App',
   },
   {
@@ -55,7 +55,7 @@ export const projects: ProjectItem[] = [
     categories: ['Full Stack', 'Web Development'],
     githubUrl: 'https://github.com/nandapulluri11/Book-LMS',
     liveUrl: null,
-    screenshotUrl: null,
+    screenshotUrl: '/images/projects/book-lms.jpg',
     accentLabel: 'Library Management System',
   },
   {
@@ -64,12 +64,11 @@ export const projects: ProjectItem[] = [
     status: 'Completed',
     description:
       'A computer vision project focused on recognizing and identifying students using facial recognition techniques.',
-    // Actual technologies verified from repository files (requirements.txt & app.py)
     technologies: ['Python', 'OpenCV', 'Flask', 'Streamlit', 'SQLite', 'NumPy', 'Pandas'],
     categories: ['AI / Machine Learning', 'Computer Vision'],
     githubUrl: 'https://github.com/nandapulluri11/StudentFaceRecognition',
     liveUrl: null,
-    screenshotUrl: null,
+    screenshotUrl: '/images/projects/student-face-recognition.jpg',
     accentLabel: 'Facial Recognition & Attendance',
   },
   {
@@ -78,12 +77,11 @@ export const projects: ProjectItem[] = [
     status: 'Completed',
     description:
       'A gesture-based computer interaction project that explores controlling computer operations using hand gestures.',
-    // Actual technologies verified from repository files (requirements.txt & README.md)
     technologies: ['Python', 'OpenCV', 'MediaPipe', 'PyAutoGUI'],
     categories: ['AI / Machine Learning', 'Computer Vision'],
     githubUrl: 'https://github.com/nandapulluri11/gesture-control-main',
     liveUrl: null,
-    screenshotUrl: null,
+    screenshotUrl: '/images/projects/gesture-control-system.jpg',
     accentLabel: 'Real-Time Hand Tracking HCI',
   },
   {
@@ -111,7 +109,7 @@ export const projects: ProjectItem[] = [
     categories: ['Full Stack', 'In Progress'],
     githubUrl: null,
     liveUrl: null,
-    screenshotUrl: null,
+    screenshotUrl: '/images/projects/drivex.jpg',
     accentLabel: 'Planned Stack • P2P Marketplace',
   },
   {
@@ -130,7 +128,7 @@ export const projects: ProjectItem[] = [
     categories: ['AI / Machine Learning', 'In Progress'],
     githubUrl: null,
     liveUrl: null,
-    screenshotUrl: null,
+    screenshotUrl: '/images/projects/yonvix-ai.jpg',
     accentLabel: 'Concept & Architecture • In Progress',
   },
 ];
