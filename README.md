@@ -35,13 +35,5 @@ A production-quality, responsive personal portfolio built with **React**, **Type
    npm run build
    ```
 
-## Future Updates (Assets & Content)
 
-- **Profile Photo**: Replace `src/assets/profile-placeholder.svg` or update the import in `src/components/Hero.tsx`.
-- **Resume PDF**: Place your PDF in `public/` (e.g. `public/Nanda_Kishore_Resume.pdf`) and set `resumeUrl: '/Nanda_Kishore_Resume.pdf'` in `src/data/personal.ts`.
-- **Project Screenshots**: Add images to `public/projects/` and set `screenshotUrl` in `src/data/projects.ts`.
-
-- **Profile Photo**: Replace `src/assets/profile-placeholder.svg` or update the import in `src/components/Hero.tsx`.
-- **Resume PDF**: Place your PDF in `public/` (e.g. `public/Nanda_Kishore_Resume.pdf`) and set `resumeUrl: '/Nanda_Kishore_Resume.pdf'` in `src/data/personal.ts`.
-- **Project Screenshots**: Add images to `public/projects/` and set `screenshotUrl` in `src/data/projects.ts`.
 
