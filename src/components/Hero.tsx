@@ -124,7 +124,7 @@ export function Hero() {
             <button
               type="button"
               onClick={handleResumeClick}
-              className="inline-flex items-center gap-2 rounded-lg border border-dashed border-[var(--border-strong)] bg-transparent px-4 py-3 text-sm font-medium text-[var(--text-secondary)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
+              className="inline-flex items-center gap-2 rounded-lg border border-[var(--accent)] bg-[var(--accent)]/10 px-5 py-3 text-sm font-medium text-[var(--accent)] shadow-sm transition-all duration-200 hover:bg-[var(--accent)]/20 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] focus-visible:ring-offset-2"
             >
               <FileText className="h-4 w-4" />
               {personalInfo.resumeUrl ? 'Download Resume' : 'Resume (Coming Soon)'}
