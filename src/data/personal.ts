@@ -72,5 +72,5 @@ export const personalInfo = {
     },
   ] satisfies SocialLink[],
   // Replace with an actual PDF path (e.g. '/Nanda_Kishore_Resume.pdf') when available
-  resumeUrl: null as string | null,
+  resumeUrl: '/resume.pdf' as string | null,
 };
